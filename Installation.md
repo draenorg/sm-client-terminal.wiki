@@ -7,7 +7,8 @@ Right now you need to config this manually.
 ```bash
 alias sm=~/.sourcemod/sm_tools.sh
 ```
-3. Inside the `environments` folder set a config file for your game example: `l4d2.env`, the content will contain:
+3. Give run access to `~/.sourcemod/sm_tools.sh`
+4. Inside the `environments` folder set a config file for your game example: `l4d2.env`, the content will contain:
 ```ini
 SSH_PORT=1157
 SSH_HOST=123.456.789.123
@@ -17,10 +18,10 @@ DEBUG_REMOTE_PATH=/home/l4d2dev/serverfiles/left4dead2
 PRODUCTION_REMOTE_USER=l4d2production
 PRODUCTION_REMOTE_PATH=/home/l4d2production/serverfiles/left4dead2
 ```
-4. Download the version of sourcemod you want to use
-5. Unzip the include files inside `~/.sourcemod/include`
-6. Unzip the corresponding spcomp to `~/.sourcemod`
-7. Give run access to `spcomp`: `chmod +x ~/.sourcemod/spcomp`
+5. Download the version of sourcemod you want to use
+6. Unzip the include files inside `~/.sourcemod/include`
+7. Unzip the corresponding spcomp to `~/.sourcemod`
+8. Give run access to `spcomp`: `chmod +x ~/.sourcemod/spcomp`
 
 # How to use in a plugin
 
