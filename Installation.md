@@ -41,3 +41,10 @@ When use `full` or `simple`
 ![full-plugin-example](https://i.ibb.co/hmkwcpB/full-plugin.jpg)
 2. Simple: when you just need to code inside compiled folder
 ![simple-plugin-example](https://i.ibb.co/8gZ84nx/simple-plugin.jpg)
+3. Now you can use the next commands with `sm` inside your plugin folder:
+*   `compile`: compile edited/new files (use --all for force all files to compile)
+*   `debug`: release to local server
+*   `deploy`: release to development server
+*   `release`: release to production server
+*   `game`: return game detected
+*   `methodmapize`: the script will do some regular expression replacements and save the new file in the same directory with .m appended to the file name.
