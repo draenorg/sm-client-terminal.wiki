@@ -20,6 +20,7 @@ PRODUCTION_REMOTE_PATH=/home/l4d2production/serverfiles/left4dead2
 4. Download the version of sourcemod you want to use
 5. Unzip the include files inside `~/.sourcemod/include`
 6. Unzip the corresponding spcomp to `~/.sourcemod`
+7. Give run access to `spcomp`: `chmod +x ~/.sourcemod/spcomp`
 
 # How to use in a plugin
 
