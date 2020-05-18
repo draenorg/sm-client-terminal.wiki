@@ -7,7 +7,7 @@ Right now you need to config this manually.
 ```bash
 alias sm=~/.sourcemod/sm_tools.sh
 ```
-3. Inside the `environments` folder set a config file for your game example: `l4d2.env`, the content seems like:
+3. Inside the `environments` folder set a config file for your game example: `l4d2.env`, the content will contain:
 ```ini
 SSH_PORT=1157
 SSH_HOST=123.456.789.123
@@ -35,9 +35,9 @@ Inside your plugin folder, create a file called: `manifest.json`, the content se
 }
 ```
 
-When use `full` or `simple`
+When to use `full` or `simple`
 
-1. Full: when you need to have folders since addons, cfg, models, etc.
+1. Full: when you need the addons, cfg, models folders etc
 ![full-plugin-example](https://i.ibb.co/hmkwcpB/full-plugin.jpg)
 2. Simple: when you just need to code inside compiled folder
 ![simple-plugin-example](https://i.ibb.co/8gZ84nx/simple-plugin.jpg)
