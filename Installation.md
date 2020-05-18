@@ -17,7 +17,7 @@ DEBUG_LOCAL_PATH=/home/alejandro/gameservers/l4d2/serverfiles/left4dead2
 DEBUG_REMOTE_PATH=/home/l4d2dev/serverfiles/left4dead2
 PRODUCTION_REMOTE_PATH=/home/l4d2production/serverfiles/left4dead2
 ```
-4. Download the version of sourcemod you want yo use
+4. Download the version of sourcemod you want to use
 5. Unzip the include files inside `~/.sourcemod/include`
 6. Unzip the the corresponding spcomp to `~/.sourcemod`
 
