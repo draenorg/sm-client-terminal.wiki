@@ -7,7 +7,7 @@ Right now you need to config this manually.
 ```bash
 alias sm=~/.sourcemod/sm_tools.sh
 ```
-3. Give run access to `~/.sourcemod/sm_tools.sh`
+3. Give run access to `~/.sourcemod/sm_tools.sh` : `chmod +x ~/.sourcemod/sm_tools.sh`
 4. Inside the `environments` folder set a config file for your game example: `l4d2.env`, the content will contain:
 ```ini
 SSH_PORT=1157
