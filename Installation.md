@@ -41,7 +41,7 @@ When to use `full` or `simple`
 
 1. Full: when you need the addons, cfg, models folders etc
 ![full-plugin-example](https://i.ibb.co/hmkwcpB/full-plugin.jpg)
-2. Simple: when you just need to code inside compiled folder
+2. Simple: when you just need to code inside scripting folder
 ![simple-plugin-example](https://i.ibb.co/8gZ84nx/simple-plugin.jpg)
 3. Now you can use the next commands with `sm` inside your plugin folder:
 *   `compile`: compile edited/new files (use --all for force all files to compile)
